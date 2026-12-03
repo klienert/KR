@@ -1,3 +1,14 @@
+#Build Output
 build/
 *.o
 *.d
+
+# Project Binaries
+week05/calc
+
+#mac OS debug symbols
+*.dSYM/
+
+# Editor / OS crap
+.DS_Store
+.vscode/
