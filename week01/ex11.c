@@ -5,7 +5,7 @@
 
 int main(void) {
 
-	/* Sample  word count */
+	/* Sample word count */
 	int c, nl, nw, nc, state; 
 
 	// nl = new line, nw = new word, nc = new char
