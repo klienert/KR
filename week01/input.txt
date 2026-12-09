@@ -1,8 +1,2 @@
-TEST
-TEST again	and again...
-
-1, 2, 3...
-
-WTF?
-
-Is this 	even working   
+Enter line
+Line: pú<ù
